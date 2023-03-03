@@ -1,5 +1,6 @@
 Welcome to the pmv-ads-2023-1-e2-proj-int-t8-e2-grp1-langsocials wiki!
 
+## [Projeto](https://github.com/orgs/ICEI-PUC-Minas-PMV-ADS/projects/232)
 
 ## Metodologia (Refinar e mover para documentação do projeto)
 
